@@ -4,7 +4,7 @@
   <hr />
 
   <app-auth />
-  @if(isAdmin()){
-  <p>Only admins</p>
-  }
+  <ng-template appAuth="admin">
+    <p>Only admins</p>
+  </ng-template>
 </main>
